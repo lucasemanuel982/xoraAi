@@ -2,6 +2,8 @@
 
 Landing page moderna e responsiva para o Xora AI Video Editor - uma plataforma SaaS de edição de vídeo com inteligência artificial.
 
+Link do projeto: https://xora-ai-brown.vercel.app/
+
 ## Sobre o Projeto
 
 O Xora é uma landing page desenvolvida para apresentar um editor de vídeo com IA que oferece:
